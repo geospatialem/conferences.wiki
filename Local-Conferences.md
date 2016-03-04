@@ -1,4 +1,4 @@
-## Conferences:
+## Local Conferences:
 
 ### April
 * [MinneWebCon](http://minnewebcon.org), Minneapolis
