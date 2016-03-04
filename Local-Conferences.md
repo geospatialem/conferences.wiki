@@ -1,10 +1,8 @@
-## Local Conferences:
-
-### April
+## April
 * [MinneWebCon](http://minnewebcon.org), Minneapolis
 
-### June
+## June
 * [EYEO Festival](http://eyeofestival.com), Minneapolis
 
-### August
+## August
 * [Midwest JS] (www.midwestjs.com), Minneapolis
